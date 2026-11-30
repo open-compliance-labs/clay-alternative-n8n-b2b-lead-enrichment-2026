@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "findworkemails": {
+      "type": "http",
+      "url": "https://findworkemails.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_FINDWORKEMAILS_API_KEY"
+      }
+    }
+  }
+}
